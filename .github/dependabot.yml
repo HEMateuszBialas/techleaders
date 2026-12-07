@@ -11,9 +11,12 @@ updates:
       minor-and-patch:
         update-types: [minor, patch]
     # TypeScript 7 is not supported by typescript-eslint yet (lint fails). Revisit when it is.
+    # Prisma versions are held by the owner decision in .ai/specs/implemented/2026-11-19-scheduled-maintenance.md.
     ignore:
       - dependency-name: typescript
         update-types: [version-update:semver-major]
+      - dependency-name: "prisma"
+      - dependency-name: "@prisma/*"
 
   - package-ecosystem: github-actions
     directory: /
