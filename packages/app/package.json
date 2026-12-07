@@ -26,7 +26,7 @@
     "better-auth": "~1.7.29",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
-    "next": "16.4.6",
+    "next": "16.5.0",
     "pg": "^8.23.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
@@ -51,13 +51,13 @@
     "@types/react-dom": "^19",
     "@vitest/browser": "5.1.2",
     "@vitest/browser-playwright": "5.1.2",
-    "playwright": "^1.65.1",
+    "playwright": "^1.65.2",
     "prisma": "8.0.0-rc.33",
     "redis": "^6.4.0",
     "remark-gfm": "^4.0.1",
     "storybook": "10.6.9",
     "tailwindcss": "^4",
-    "temporal-polyfill": "^1.0.8",
+    "temporal-polyfill": "^1.0.9",
     "vite": "^8.4.0"
   }
 }
