@@ -22,7 +22,7 @@
     "@commerceos/core": "*",
     "@commerceos/database": "*",
     "@tabler/icons-react": "^3.53.0",
-    "awilix": "^13.0.6",
+    "awilix": "^14.0.1",
     "better-auth": "~1.7.29",
     "class-variance-authority": "^0.7.1",
     "cn": "^0.5.2",
