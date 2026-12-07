@@ -55,7 +55,7 @@
     "prisma": "8.0.0-rc.33",
     "redis": "^6.4.0",
     "remark-gfm": "^4.0.1",
-    "storybook": "10.6.9",
+    "storybook": "11.0.2",
     "tailwindcss": "^4",
     "temporal-polyfill": "^1.0.8",
     "vite": "^8.4.0"
