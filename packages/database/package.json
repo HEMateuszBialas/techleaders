@@ -16,10 +16,10 @@
   },
   "dependencies": {
     "@commerceos/core": "*",
-    "@mikro-orm/core": "^7.2.13",
-    "@mikro-orm/migrations": "^7.2.13",
-    "@mikro-orm/postgresql": "^7.2.13",
-    "@mikro-orm/seeder": "^7.2.13"
+    "@mikro-orm/core": "^7.2.14",
+    "@mikro-orm/migrations": "^7.2.14",
+    "@mikro-orm/postgresql": "^7.2.14",
+    "@mikro-orm/seeder": "^7.2.14"
   },
   "devDependencies": {
     "@commerceos/config": "*"
